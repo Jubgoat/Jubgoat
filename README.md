@@ -1,13 +1,13 @@
 # Hello, I am Zack 
 
-I'm a Software Engineering/Computer Science student at SNHU.
+(Placeholder for Self Assessment.)
 
 ## Projects
-- **hash-table-bids**: Hash table bid manager with dynamic resizing (C++)
-- **cs465-fullstack**: Full stack development with MEAN
+- **cs405-Secure Coding**: SQL Injection Demo
 - **imac-3d-scene**: 3D scene in C++
+- **hash-table-bids**: Hash table bid manager with dynamic resizing (C++)
 
 ## Links
-- [My Portfolio](https://github.com/Jubgoat/405_SecureCoding)
-- [My Portfolio](https://github.com/Jubgoat/imac-3d-scene)
-- [My Portfolio](https://github.com/Jubgoat/hash-table-bids)
+- [CS405 - Secure Coding](https://github.com/Jubgoat/405_SecureCoding)
+- [CS330 - iMac scene - OpenGL](https://github.com/Jubgoat/imac-3d-scene)
+- [CS260 - Algorithms](https://github.com/Jubgoat/hash-table-bids)
