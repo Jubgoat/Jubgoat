@@ -8,4 +8,6 @@ I'm a Software Engineering/Computer Science student at SNHU.
 - **imac-3d-scene**: 3D scene in C++
 
 ## Links
-- [My Portfolio](https://jubgoat.github.io)
+- [My Portfolio](https://github.com/Jubgoat/405_SecureCoding)
+- [My Portfolio](https://github.com/Jubgoat/imac-3d-scene)
+- [My Portfolio](https://github.com/Jubgoat/hash-table-bids)
