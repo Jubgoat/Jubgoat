@@ -1,4 +1,4 @@
-# Hello, I am Zachary Crostreet,
+# Hi, I'm Zachary Crostreet,
   I am  recent Computer Science Graduate, majoring in Software Engineering.
 
 (Placeholder for Self Assessment.)
